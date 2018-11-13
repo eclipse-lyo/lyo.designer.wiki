@@ -214,6 +214,6 @@ be desired to edit them beforehand.
 
 Edit the models and manually add the pathes as follows:
 
-    &lt;oslc4j_tc:Toolchain ….. xsi:schemaLocation=&quot;http://org.eclipse.lyo/oslc4j/toolChain ../org.eclipse.lyo.oslc4j.adaptormodel/model/toolchain.ecore&quot; …&gt;
+    <oslc4j_tc:Toolchain ….. xsi:schemaLocation="http://org.eclipse.lyo/oslc4j/toolChain ../org.eclipse.lyo.oslc4j.adaptormodel/model/toolchain.ecore" …>
 
-    &lt;adaptorInterfaces xsi:schemaLocation=&quot;http://org.eclipse.lyo/oslc4j/adaptorInterface ../org.eclipse.lyo.oslc4j.adaptormodel/model/adaptorInterface.ecore&quot; name=&quot;Testing Tool&quot; …
+    <adaptorInterfaces xsi:schemaLocation=&quot;http://org.eclipse.lyo/oslc4j/adaptorInterface ../org.eclipse.lyo.oslc4j.adaptormodel/model/adaptorInterface.ecore" name="Testing Tool" …>

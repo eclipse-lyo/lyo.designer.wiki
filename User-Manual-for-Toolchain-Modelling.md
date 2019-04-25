@@ -1,0 +1,1 @@
+This page has moved to [Lyo's new documentation](http://oslc.github.io/developing-oslc-applications/eclipse_lyo/toolchain-modelling-workshop.html).

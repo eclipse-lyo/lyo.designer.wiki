@@ -32,8 +32,8 @@ following once-only installation and configuration of your Eclipse
 environment are required:
 
 1.  Make sure your environment is setup for OSLC4J development as
-    instructed on [General Setup for OSLC4J
-    development](https://wiki.eclipse.org/Lyo/General_Setup_for_OSLC4J_Development)
+    instructed on [Eclipse Setup for OSLC4J
+    development](http://oslc.github.io/developing-oslc-applications/eclipse_lyo/eclipse-setup-for-lyo-based-development.html)
 2.  Uninstall any current Lyo plugins from your Eclipse workspace
     -   To avoid confusions, it is recommended to run different Eclipse
         workspaces for Lyo plugin binaries, and running from source
@@ -44,8 +44,7 @@ environment are required:
     3.  A suitable EMF editor such as "EMF Facet SDK"\* or *"EMF -
         Eclipse Modeling Framework SDK"* .
     4.  Eclipse Plugin Development Environment
-4.  Clone the OSLC Tools repository
-    <git://git.eclipse.org/gitroot/lyo/org.eclipse.lyo.tools.git>
+4.  Clone this repository
 5.  View the Git repository in Eclipse
     1.  Open the Git Repositories perspective in Eclipse
     2.  Click the ***Add an existing local Git repository*** icon.

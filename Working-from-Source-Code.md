@@ -1,3 +1,7 @@
+> WARNING: [Tycho build fails on Maven 3.6.x](https://github.com/eclipse/lyo.designer/issues/92). Make sure you are using Maven 3.5 (the best option is to use the Maven Wrapper scripts in the root directory)
+
+---
+
 The instructions below help you setup an eclipse environment for
 developing or testing the Lyo plugins from the latest available source
 code.

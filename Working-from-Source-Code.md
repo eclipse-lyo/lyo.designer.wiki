@@ -1,4 +1,4 @@
-> **WARNING:** [Tycho build fails on Maven 3.6.x](https://github.com/eclipse/lyo.designer/issues/92). Make sure you are using Maven 3.5 (the best option is to use the Maven Wrapper scripts in the root directory)
+> **WARNING:** [Tycho build fails on Maven 3.6.1](https://bugs.eclipse.org/bugs/show_bug.cgi?id=546463). Make sure you are using Maven 3.5.x (Maven Wrapper in the root folder provides it), 3.6.0 or 3.6.2+.
 
 ---
 

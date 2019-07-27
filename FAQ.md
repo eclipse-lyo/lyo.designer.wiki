@@ -24,8 +24,12 @@ _Be sure to check each old file individually to make sure it was generated._
 
 **Q: All the boxes in the model have "Invalid" written inside.**
 
-A: Downgrade to Eclipse 2018-09 or older (as of 2019-04-20).
+A: ~Downgrade to Eclipse 2018-09 or older (as of 2019-04-20).~ Everything works fine in Eclipse 2019-06.
 
 **Q: I am getting javax.servlet.ServletException: org.glassfish.jersey.server.ContainerException: org.apache.jasper.JasperException: Unable to compile class for JSP**
 
 A: You have re-generated the POJOs from the Specification model with Lyo Designer 4.0 but your OSLC Server code was generated with Lyo Designer 2.4 or lower.
+
+**Q: Internal error occurred during Loading Models.**
+
+Lyo Designer does not support backwards compatibility of the models. Once you open it (and save it) under the new version, it is no longer guaranteed to work with older versions of Lyo. See https://github.com/eclipse/lyo.designer/issues/14 for details. 

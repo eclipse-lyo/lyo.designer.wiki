@@ -2,7 +2,7 @@
 
 [![](https://i.imgur.com/968P1tn.png)](https://imgur.com/968P1tn)
 
-Most likely you have opened an old model file with a new version of Lyo Designer.
+Most likely you have opened an old model file with a new version of Lyo Designer. You may need to do some updates to your model, check the warnings carefully and check out https://oslc.github.io/developing-oslc-applications/eclipse_lyo/toolchain-modelling-workshop#adapter-interface-view
 
 ### Q: I see weird icons with red in my toolchain diagram when I open it
 

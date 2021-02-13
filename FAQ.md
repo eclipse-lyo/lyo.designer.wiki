@@ -1,3 +1,7 @@
+### Q: I see weird oversized P and C icons in my toolchain diagram when I open it
+
+[![](https://i.imgur.com/968P1tn.png)](https://imgur.com/968P1tn)
+
 ### Q: Old generated files are not deleted automatically.
 
 Yes, this is the expected behaviour, in case your code depends on the old generated code. If you want to make sure all old generated files have been removed, run the following command in a shell (Git Bash on Windows should work just fine, on Mac you will need to install `findutils` via brew and add them to the PATH):

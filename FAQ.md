@@ -2,8 +2,11 @@
 
 [![](https://i.imgur.com/968P1tn.png)](https://imgur.com/968P1tn)
 
-If you something similar to this, it most likely means you do not have [org.eclipse.lyo.tools.domainmodels](https://github.com/eclipse/lyo/tree/master/domains/org.eclipse.lyo.tools.domainmodels) project loaded but your Lyo Designer models refer to it. Same applies to your own domain models referenced from the toolchain model.
+Most likely you have opened an old model file with a new version of Lyo Designer.
 
+### Q: I see weird icons with red in my toolchain diagram when I open it
+
+Most likely you do not have [org.eclipse.lyo.tools.domainmodels](https://github.com/eclipse/lyo/tree/master/domains/org.eclipse.lyo.tools.domainmodels) project loaded but your Lyo Designer models refer to it. Same applies to your own domain models referenced from the toolchain model. See https://oslc.github.io/developing-oslc-applications/eclipse_lyo/modelling-howto.html for the guidance.
 
 ### Q: Old generated files are not deleted automatically.
 
